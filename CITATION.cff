@@ -1,0 +1,46 @@
+cff-version: 1.2.0
+message: Please cite this software version and the associated study when using this work.
+type: software
+title: Lead-wise CNN and SHAP analysis for VT versus SVT-A in 12-lead ECGs
+version: 0.1.0
+authors:
+- given-names: Zahra
+  family-names: Teimouri-Jervekani
+  affiliation: Cardiac Rehabilitation Research Center, Cardiovascular Research Institute, Department of
+    Cardiology, School of Medicine, Isfahan University of Medical Sciences, Isfahan, Iran
+- given-names: Fahimeh
+  family-names: Nasimi
+  affiliation: Department of Computer Science, Khansar Campus, University of Isfahan, Isfahan, Iran
+- given-names: Mohammadreza
+  family-names: Yazdchi
+  affiliation: Department of Biomedical Engineering, Faculty of Engineering, University of Isfahan, Isfahan,
+    Iran
+- given-names: Ghazal
+  family-names: MogharehZadeh
+  affiliation: Department of Biomedical Engineering, Faculty of Engineering, University of Isfahan, Isfahan,
+    Iran
+- given-names: Javad
+  family-names: Tezerji
+  affiliation: Department of Biomedical Engineering, Faculty of Engineering, University of Isfahan, Isfahan,
+    Iran
+- given-names: Farzan
+  family-names: Niknejad Mazandarani
+  affiliation: Department of Electrical, Computer and Biomedical Engineering, Toronto Metropolitan University,
+    Toronto, Canada
+- given-names: Maryam
+  family-names: Mohebbi
+  affiliation: Department of Biomedical Engineering, Faculty of Electrical Engineering, K. N. Toosi University
+    of Technology, Tehran, Iran
+abstract: Python implementation of a lead-wise convolutional neural network for two-class ECG research.
+  The supplied script trains on fixed 500-sample windows and computes VT-output SHAP attributions. Additional
+  tools check the companion MAT data and recalculate metrics from confusion counts. The original beat-centered
+  analysis is not fully represented.
+keywords:
+- 12-lead electrocardiography
+- wide-complex tachycardia
+- ventricular tachycardia
+- supraventricular tachycardia with aberrancy
+- electrophysiology
+- ECG signal processing
+- convolutional neural networks
+- SHAP
